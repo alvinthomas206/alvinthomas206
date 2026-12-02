@@ -109,7 +109,7 @@ h1, h2, h3, p, figure { margin: 0; }
 .section-heading { margin-bottom: 31px; }
 .section-heading h2 { margin-top: 9px; line-height: 1.02; font-size: clamp(2.45rem, 4.45vw, 4rem); letter-spacing: -.055em; font-weight: 650; text-wrap: balance; }
 .section-heading p:not(.command) { color: var(--muted); margin-top: 12px; line-height: 1.6; }
-.projects-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.projects-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
 .project-wrap.featured { grid-column: 1 / -1; }
 .project-card { height: 100%; overflow: hidden; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); transition: border-color 180ms, box-shadow 180ms; }
 .project-card:hover, .project-card:focus-within { border-color: #3e6394; box-shadow: 0 10px 30px #01050c70; }
@@ -217,6 +217,9 @@ h1, h2, h3, p, figure { margin: 0; }
   .shell { width: calc(100% - 68px); }
   .header-contact { display: none; }
 }
+@media (max-width: 960px) {
+  .projects-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
 @media (max-width: 850px) {
   .shell { width: calc(100% - 44px); }
   .header-inner { min-height: 62px; }
@@ -234,6 +237,7 @@ h1, h2, h3, p, figure { margin: 0; }
   .profile { justify-self: start; width: min(100%, 380px); }
   .portrait-frame { aspect-ratio: 1.06; }
   .featured .project-card, .about-grid, .contact-grid { grid-template-columns: 1fr; }
+  .projects-grid { grid-template-columns: 1fr; }
   .featured .project-visual { border-right: 0; border-bottom: 1px solid var(--line); }
   .interests { grid-template-columns: 1fr; }
 }
@@ -245,7 +249,7 @@ h1, h2, h3, p, figure { margin: 0; }
   .hero-coordinates, .window-session { display: none; }
   .hero-actions { gap: 8px; }
   .hero-actions .button { padding-inline: 11px; }
-  .projects-grid, .leadership, .photo-grid { grid-template-columns: 1fr; }
+  .leadership, .photo-grid { grid-template-columns: 1fr; }
   .photo-tile:first-child { grid-row: span 1; }
   .photo-grid { grid-auto-rows: 210px; }
   .leadership-icon { justify-self: start; width: 96px; }

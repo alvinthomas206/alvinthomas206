@@ -1,7 +1,7 @@
 import Image from "next/image";
 import {
   Anchor, ArrowDown, Award, Camera, Code2, Database, Download, ExternalLink,
-  GitBranch, Github, Instagram, Layers3, Mail, MapPin, Network, Route,
+  FileText, GitBranch, Github, Instagram, Layers3, Mail, MapPin, Network, Route,
   Sailboat, Sparkles, Terminal, Trophy, Users, Wrench,
 } from "lucide-react";
 import { Firefly } from "@/components/firefly";
@@ -21,7 +21,7 @@ function SectionHeading({ command, title, description }: { command: string; titl
 const interestIcons = [Code2, Sparkles, Camera];
 const skillIcons = [Code2, Database, Wrench, Sparkles];
 const achievementIcons = [Award, Trophy, Anchor, Sailboat];
-const projectIcons = [Layers3, Users, Route];
+const projectIcons = [Layers3, Users, Route, FileText];
 
 export default function Home() {
   return (
@@ -80,7 +80,7 @@ export default function Home() {
         </section>
 
         <section id="projects" className="section project-section shell">
-          <Reveal><SectionHeading command="ls ./projects" title="Featured projects" description="Software for local businesses, family communities, and public transport journeys." /></Reveal>
+          <Reveal><SectionHeading command="ls ./projects" title="Featured projects" /></Reveal>
           <div className="projects-grid">
             {projects.map((project, index) => {
               const Icon = projectIcons[index % projectIcons.length];
@@ -89,7 +89,7 @@ export default function Home() {
                   <article className="project-card">
                     <div className={"project-visual visual-" + index}>
                       {project.image
-                        ? <Image src={project.image.src} alt={project.image.alt} fill sizes="(max-width: 700px) 100vw, (max-width: 1050px) 50vw, 610px" />
+                        ? <Image src={project.image.src} alt={project.image.alt} fill sizes={index === 0 ? "(max-width: 730px) 100vw, 610px" : "(max-width: 730px) 100vw, (max-width: 960px) 50vw, 400px"} />
                         : <div className="project-art" aria-hidden="true"><div><Icon size={36} strokeWidth={1.45} /></div></div>}
                     </div>
                     <div className="project-info">

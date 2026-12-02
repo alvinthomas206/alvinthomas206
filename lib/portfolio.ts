@@ -50,8 +50,9 @@ export const projects: Project[] = [
     title: "Edathara Kudumbayogam",
     type: "Community platform",
     description: "A digital home for a family community to share family information, activities, and upcoming events.",
-    tech: ["Next.js", "Tailwind CSS", "Firebase"],
+    tech: ["HTML", "JavaScript", "Tailwind CSS", "Firebase", "Supabase"],
     live: "https://www.edatharakudumbayogam.com/",
+    code: "https://github.com/alvinthomas206/edathara",
     image: { src: "/media/edathara.jpg", alt: "Edathara Kudumbayogam homepage with a Kerala backwaters backdrop" },
   },
   {
@@ -59,10 +60,11 @@ export const projects: Project[] = [
     type: "Travel technology / Transportation",
     status: "In Development",
     tagline: "Your Journey. Every Route. One Place.",
-    description: "A smart multi-modal travel planner that brings public transportation options together, helping users discover routes, compare fares and plan journeys efficiently.",
-    tech: ["Next.js", "React", "Supabase"],
+    description: "A public transport planner for discovering Indian train journeys and Kerala private bus routes, with timetable-based suggestions for direct and connecting trips.",
+    tech: ["HTML", "CSS", "JavaScript", "Python", "Firebase (Firestore)"],
     categories: ["Travel Tech", "Transportation", "Route Planning", "Full-Stack Development"],
     live: "https://golocalbustrainnew.vercel.app/",
+    code: "https://github.com/alvinthomas206/golocalbustrain",
     image: { src: "/media/golocal.jpg", alt: "GoLocal home screen with options for train and Kerala bus journeys" },
     roadmap: {
       features: [
@@ -74,6 +76,14 @@ export const projects: Project[] = [
       ],
       vision: "Make public transportation easier to use by helping people find and understand their travel options.",
     },
+  },
+  {
+    title: "DocuPilot AI",
+    type: "Developer tools",
+    status: "Hackathon MVP",
+    description: "Turns a project description or source-code ZIP into an editable documentation draft with Gemini, Mermaid architecture diagrams, and Markdown export.",
+    tech: ["Next.js", "TypeScript", "Gemini API", "Zod", "Mermaid"],
+    code: "https://github.com/alvinthomas206/DocuPilot-AI",
   },
 ];
 

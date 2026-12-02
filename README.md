@@ -9,8 +9,9 @@ I’m also an NCC Naval Cadet with 3(K) Naval Unit, Kollam. Away from the keyboa
 | Project | What it does | Links |
 | --- | --- | --- |
 | **NearStock** | Helps customers check local stock and gives merchants tools to manage inventory, billing, and customer interactions. | [Live site](https://nearstockapp.vercel.app) · [Source code](https://github.com/alvinthomas206/NearStock) |
-| **Edathara Kudumbayogam** | A website for a family community to preserve its history and share events and announcements. | [Live site](https://www.edatharakudumbayogam.com/) |
-| **GoLocal** | A public transport planner for discovering train and bus routes. Fare comparison and multimodal routing are planned. **In development.** | [Preview](https://golocalbustrainnew.vercel.app/) |
+| **Edathara Kudumbayogam** | A family association website for sharing its history, events, and announcements. Built with HTML, JavaScript, Tailwind CSS, Firebase, and Supabase. | [Live site](https://www.edatharakudumbayogam.com/) · [Source code](https://github.com/alvinthomas206/edathara) |
+| **GoLocal** | A train and bus journey planner with a static HTML, CSS, and JavaScript frontend, Python endpoints, and a Firestore-backed bus admin portal. Fare comparison and multimodal routing are planned. **In development.** | [Preview](https://golocalbustrainnew.vercel.app/) · [Source code](https://github.com/alvinthomas206/golocalbustrain) |
+| **DocuPilot AI** | A hackathon MVP that turns a description or source-code ZIP into editable documentation, Mermaid diagrams, and Markdown. Built with Next.js, TypeScript, Gemini, and Zod. | [Source code](https://github.com/alvinthomas206/DocuPilot-AI) |
 
 ## Highlights
 
