@@ -49,7 +49,7 @@ export const projects: Project[] = [
   {
     title: "Edathara Kudumbayogam",
     type: "Community platform",
-    description: "A digital home for a family community to share family information, activities, and upcoming events.",
+    description: "A family association website for sharing its history, announcements, and upcoming events.",
     tech: ["HTML", "JavaScript", "Tailwind CSS", "Firebase", "Supabase"],
     live: "https://www.edatharakudumbayogam.com/",
     code: "https://github.com/alvinthomas206/edathara",
@@ -57,10 +57,10 @@ export const projects: Project[] = [
   },
   {
     title: "GoLocal",
-    type: "Travel technology / Transportation",
+    type: "Transport planner",
     status: "In Development",
     tagline: "Your Journey. Every Route. One Place.",
-    description: "A public transport planner for discovering Indian train journeys and Kerala private bus routes, with timetable-based suggestions for direct and connecting trips.",
+    description: "Find Indian train and Kerala bus routes, with timetable-based options for direct trips and transfers.",
     tech: ["HTML", "CSS", "JavaScript", "Python", "Firebase (Firestore)"],
     categories: ["Travel Tech", "Transportation", "Route Planning", "Full-Stack Development"],
     live: "https://golocalbustrainnew.vercel.app/",
@@ -81,9 +81,10 @@ export const projects: Project[] = [
     title: "DocuPilot AI",
     type: "Developer tools",
     status: "Hackathon MVP",
-    description: "Turns a project description or source-code ZIP into an editable documentation draft with Gemini, Mermaid architecture diagrams, and Markdown export.",
+    description: "Generate editable project docs from a description or ZIP, with Gemini, Mermaid diagrams, and Markdown export.",
     tech: ["Next.js", "TypeScript", "Gemini API", "Zod", "Mermaid"],
     code: "https://github.com/alvinthomas206/DocuPilot-AI",
+    image: { src: "/media/docupilot-ai.jpg", alt: "DocuPilot AI home screen with a project details form and a ZIP upload panel" },
   },
 ];
 

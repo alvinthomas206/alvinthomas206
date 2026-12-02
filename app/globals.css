@@ -109,9 +109,9 @@ h1, h2, h3, p, figure { margin: 0; }
 .section-heading { margin-bottom: 31px; }
 .section-heading h2 { margin-top: 9px; line-height: 1.02; font-size: clamp(2.45rem, 4.45vw, 4rem); letter-spacing: -.055em; font-weight: 650; text-wrap: balance; }
 .section-heading p:not(.command) { color: var(--muted); margin-top: 12px; line-height: 1.6; }
-.projects-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.projects-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: start; gap: 18px; }
 .project-wrap.featured { grid-column: 1 / -1; }
-.project-card { height: 100%; overflow: hidden; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); transition: border-color 180ms, box-shadow 180ms; }
+.project-card { overflow: hidden; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); transition: border-color 180ms, box-shadow 180ms; }
 .project-card:hover, .project-card:focus-within { border-color: #3e6394; box-shadow: 0 10px 30px #01050c70; }
 .featured .project-card { display: grid; grid-template-columns: 1.13fr 1fr; }
 .project-visual { min-height: 144px; position: relative; overflow: hidden; background: radial-gradient(ellipse at 50% 15%, #264877, #111d33 80%); border-bottom: 1px solid var(--line); }
@@ -126,24 +126,26 @@ h1, h2, h3, p, figure { margin: 0; }
 .project-art { position: absolute; inset: 0; display: grid; place-items: center; background-image: linear-gradient(#94b7e416 1px,transparent 1px),linear-gradient(90deg,#94b7e416 1px,transparent 1px); background-size: 26px 26px; }
 .project-art > div { display: grid; place-items: center; width: 70px; aspect-ratio: 1; color: #b8d4ff; border-radius: 14px; border: 1px solid #9dbef160; background: #10213acb; box-shadow: 0 0 36px #a2c2ff28; }
 .visual-2 .project-art > div { background: #291b37; color: #e0b4f3; border-color: #ba97e360; }
-.project-info { padding: clamp(21px, 3vw, 36px); }
+.project-info { padding: clamp(18px, 2.2vw, 28px); }
 .project-meta { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 9px; font: .77rem var(--mono); color: #a4badb; }
 .badge { display: inline-flex; padding: 3px 7px; border-radius: 4px; color: #e3c4fa; background: #2c203e; }
 .badge.deployed { color: #a1edc6; background: #123024; }
-.project-info h3 { margin-block: 10px; font-size: clamp(1.48rem, 2.6vw, 2.35rem); font-weight: 650; line-height: 1.13; letter-spacing: -.037em; }
-.project-tagline { margin-bottom: 8px; color: #dce9ff; font-weight: 600; }
+.project-info h3 { margin-block: 9px; font-size: clamp(1.45rem, 2.25vw, 1.95rem); font-weight: 650; line-height: 1.13; letter-spacing: -.037em; }
+.project-tagline { margin-bottom: 5px; color: #dce9ff; font-weight: 600; }
+.project-info .project-description { line-height: 1.5; }
+.project-info > .tags { margin-top: 13px; }
 .project-description, .about-copy, .achievement p:last-child, .leadership p { color: var(--muted); line-height: 1.66; }
 .tags { display: flex; flex-wrap: wrap; gap: 7px; list-style: none; padding: 0; margin: 17px 0 0; }
 .tags li { color: #bfd3ef; background: #131e30; border: 1px solid #24354e; border-radius: 5px; padding: 4px 8px; font: .75rem var(--mono); }
 .project-categories { margin-top: 10px; }
 .project-categories li { color: #aabbd3; background: transparent; }
-.project-links { display: flex; flex-wrap: wrap; gap: 15px; margin-top: 20px; }
+.project-links { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 15px; }
 .project-links a:first-child { color: #9ec2ff; }
-.project-roadmap { margin-top: 17px; padding-top: 14px; border-top: 1px solid var(--line); color: var(--muted); font-size: .94rem; }
+.project-roadmap { margin-top: 13px; padding-top: 11px; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; }
 .project-roadmap summary { cursor: pointer; color: var(--accent); }
 .project-roadmap p { margin-top: 12px; }
-.project-roadmap ul { list-style: disc; padding-left: 20px; margin-top: 10px; }
-.project-roadmap li + li { margin-top: 5px; }
+.roadmap-features { list-style: disc; padding-left: 20px; margin-top: 10px; }
+.roadmap-features li + li { margin-top: 5px; }
 .panel { background: var(--surface); border: 1px solid var(--line); border-radius: 9px; }
 .about-grid { display: grid; grid-template-columns: 1.35fr 1fr; gap: clamp(22px, 6vw, 76px); align-items: start; }
 .about-copy p + p { margin-top: 13px; }

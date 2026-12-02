@@ -101,15 +101,16 @@ export default function Home() {
                       {project.tagline && <p className="project-tagline">{project.tagline}</p>}
                       <p className="project-description">{project.description}</p>
                       {project.tech && <ul className="tags" aria-label="Technologies">{project.tech.map((technology) => <li key={technology}>{technology}</li>)}</ul>}
-                      {project.categories && <ul className="tags project-categories" aria-label="Categories">{project.categories.map((category) => <li key={category}>{category}</li>)}</ul>}
+                      {project.categories && !project.roadmap && <ul className="tags project-categories" aria-label="Categories">{project.categories.map((category) => <li key={category}>{category}</li>)}</ul>}
                       {(project.live || project.code) && <div className="project-links">
-                        {project.live && <a href={project.live} target="_blank" rel="noreferrer"><ExternalLink size={15} /> {project.roadmap ? "Open GoLocal preview" : "View project"}</a>}
+                        {project.live && <a href={project.live} target="_blank" rel="noreferrer"><ExternalLink size={15} /> {project.roadmap ? "View preview" : "View project"}</a>}
                         {project.code && <a href={project.code} target="_blank" rel="noreferrer"><Github size={15} /> View code</a>}
                       </div>}
                       {project.roadmap && <details className="project-roadmap">
                         <summary>Planned features</summary>
                         <p>{project.roadmap.vision}</p>
-                        <ul>{project.roadmap.features.map((feature) => <li key={feature}>{feature}</li>)}</ul>
+                        <ul className="roadmap-features">{project.roadmap.features.map((feature) => <li key={feature}>{feature}</li>)}</ul>
+                        {project.categories && <ul className="tags project-categories" aria-label="Categories">{project.categories.map((category) => <li key={category}>{category}</li>)}</ul>}
                       </details>}
                     </div>
                   </article>
