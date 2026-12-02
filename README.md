@@ -1,28 +1,50 @@
-# Alvin Thomas · Portfolio
+# Hi, I’m Alvin Thomas
 
-A terminal-themed Next.js portfolio with a desktop firefly cursor, responsive navigation, and a keyboard-accessible photography viewer.
+I’m a computer science engineering student and full-stack developer from Kerala, India. I study at the College of Engineering Chengannur and build web apps around everyday problems, from checking what’s in stock nearby to planning a trip by bus or train.
 
-## Run locally
+I’m also an NCC Naval Cadet with 3(K) Naval Unit, Kollam. Away from the keyboard, I enjoy photography and sailing.
 
-Use Node.js 22 or newer. Install with `npm ci` and start with `npm run dev`. Open [localhost:3000](http://localhost:3000). Run `npm run build` to verify a production build.
+## Selected projects
 
-## Update content and media
+| Project | What it does | Links |
+| --- | --- | --- |
+| **NearStock** | Helps customers check local stock and gives merchants tools to manage inventory, billing, and customer interactions. | [Live site](https://nearstockapp.vercel.app) · [Source code](https://github.com/alvinthomas206/NearStock) |
+| **Edathara Kudumbayogam** | A website for a family community to preserve its history and share events and announcements. | [Live site](https://www.edatharakudumbayogam.com/) |
+| **GoLocal** | A public transport planner for discovering train and bus routes. Fare comparison and multimodal routing are planned. **In development.** | [Preview](https://golocalbustrainnew.vercel.app/) |
 
-- Edit `lib/portfolio.ts` to update contact links, skills, achievements, projects, and gallery entries. The hero, about, and leadership copy live in `app/page.tsx`. Page metadata lives in `app/layout.tsx`.
-- Replace `public/media/alvin-thomas.png` or update `profile.portrait`. Update the portrait’s alt text in `app/page.tsx` if needed.
-- Add a local screenshot to `public/media` and set the project's `image.src` and `image.alt`. Add optional `live` and `code` links when available. The NearStock image comes from the [public NearStock repository](https://github.com/alvinthomas206/NearStock/tree/main/screenshots). Edathara and GoLocal use captures of their linked homepages.
-- Add photographs to `public/media` and update each entry in `photographs` with its path, title, alt text, and Instagram post URL. The lightbox links to the source post while the image loads from the local portfolio.
-- To enable the résumé link, copy your PDF into `public/media` and set `profile.resume` to its public path, such as `/media/alvin-thomas-resume.pdf`. Update `profile.instagram` for Instagram and add other social links to `profile.socials`.
+## Highlights
 
-## Enable the contact form
+- **All India Nau Sainik Camp 2026** · Won an individual bronze medal in Service Subject while representing the Kerala & Lakshadweep Directorate.
+- **ODYSSEY Hackathon** · Placed first runner-up with Team Cypher in a 32-hour hackathon.
 
-Copy `.env.example` to `.env.local`. Set `RESEND_API_KEY` to a Resend API key and `CONTACT_FROM_EMAIL` to an address on a domain you have verified with Resend. Set `CONTACT_TO_EMAIL` if you want messages delivered to a different inbox than the email in the portfolio. Restart the development server after editing environment variables.
+I’m open to internships and software development opportunities. [Email me](mailto:alvinhomas206@gmail.com) · [Instagram and photography](https://www.instagram.com/alvinthomas206/)
 
-The form confirms a send after Resend accepts it. If email delivery is unavailable, the page shows an error and offers a direct email link. [Resend setup guide](https://resend.com/nextjs)
+<details>
+<summary>About the portfolio and local setup</summary>
 
-## Deploy to Vercel
+This repository contains my terminal-themed portfolio, built with Next.js, React, TypeScript, and Tailwind CSS. The site includes an animated desktop cursor, project previews, and a keyboard-accessible photography gallery.
 
-1. Push the project to a Git repository and import it into Vercel.
-2. Choose the Next.js preset and the project root as the root directory.
-3. Add the contact environment variables in the Vercel project settings before deploying.
-4. Deploy, open the site, and submit a test message to verify delivery from your configured sender domain.
+### Run locally
+
+Use Node.js 22 or newer and run these commands from the repository root.
+
+```sh
+npm ci
+npm run dev
+```
+
+Open [localhost:3000](http://localhost:3000). Run `npm run build` to check the production build.
+
+### Update the portfolio
+
+- Edit [`lib/portfolio.ts`](lib/portfolio.ts) to change projects, links, achievements, and gallery entries. Edit [`app/page.tsx`](app/page.tsx) for page copy and [`app/layout.tsx`](app/layout.tsx) for metadata.
+- Place portraits, project screenshots, and gallery photos in [`public/media`](public/media). Update their paths and alt text wherever they’re referenced. Gallery entries can link back to the original Instagram posts.
+- To enable the résumé download, add a PDF under `public/media` and set `profile.resume` to its public URL path.
+
+### Contact form and Vercel
+
+Copy [`.env.example`](.env.example) to `.env.local`. Set `RESEND_API_KEY` to your Resend API key and `CONTACT_FROM_EMAIL` to a sender address on a verified domain. Set `CONTACT_TO_EMAIL` to override the default recipient. The site runs without these settings and offers a direct email link if the form is unavailable. [Resend setup guide](https://resend.com/nextjs)
+
+To deploy, import the repository into Vercel, select the Next.js preset, and add the contact form variables in the project settings. After deployment, submit a test message to verify delivery.
+
+</details>
