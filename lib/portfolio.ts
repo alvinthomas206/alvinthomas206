@@ -27,6 +27,7 @@ type Project = {
   status?: string;
   tagline?: string;
   description: string;
+  developmentNote?: string;
   tech?: string[];
   categories?: string[];
   roadmap?: { features: string[]; vision: string };
@@ -40,8 +41,9 @@ export const projects: Project[] = [
     title: "NearStock",
     type: "Inventory & commerce",
     status: "Deployed",
-    description: "A merchant-client platform that makes local stock easier to find and gives merchants tools to manage inventory, billing, and customer interactions.",
-    tech: ["React", "Next.js", "Firebase", "Firestore"],
+    description: "Find and reserve products from nearby shops. Merchants can manage branch inventory, run point-of-sale checkout, and track purchases and sales.",
+    developmentNote: "Merchant module controls and configurable pickup windows.",
+    tech: ["Next.js", "TypeScript", "Firebase", "Firestore", "Google Maps"],
     live: "https://nearstockapp.vercel.app",
     code: "https://github.com/alvinthomas206/NearStock",
     image: { src: "/media/nearstock.jpg", alt: "NearStock merchant dashboard preview showing inventory and pickup bookings" },
@@ -49,10 +51,10 @@ export const projects: Project[] = [
   {
     title: "Edathara Kudumbayogam",
     type: "Community platform",
-    description: "A family association website for sharing its history, announcements, and upcoming events.",
-    tech: ["HTML", "JavaScript", "Tailwind CSS", "Firebase", "Supabase"],
+    description: "A family hub with an interactive family tree, member directory, private messages, and a gallery. The latest release improves mobile chat and adds Firebase notifications.",
+    tech: ["Next.js", "React", "TypeScript", "Firebase"],
     live: "https://www.edatharakudumbayogam.com/",
-    code: "https://github.com/alvinthomas206/edathara",
+    code: "https://github.com/alvinthomas206/EdatharaKudumbayogam-",
     image: { src: "/media/edathara.jpg", alt: "Edathara Kudumbayogam homepage with a Kerala backwaters backdrop" },
   },
   {

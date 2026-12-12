@@ -100,6 +100,7 @@ export default function Home() {
                       <h3>{project.title}</h3>
                       {project.tagline && <p className="project-tagline">{project.tagline}</p>}
                       <p className="project-description">{project.description}</p>
+                      {project.developmentNote && <p className="project-description mt-3"><strong>In development.</strong> {project.developmentNote}</p>}
                       {project.tech && <ul className="tags" aria-label="Technologies">{project.tech.map((technology) => <li key={technology}>{technology}</li>)}</ul>}
                       {project.categories && !project.roadmap && <ul className="tags project-categories" aria-label="Categories">{project.categories.map((category) => <li key={category}>{category}</li>)}</ul>}
                       {(project.live || project.code) && <div className="project-links">

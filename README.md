@@ -8,8 +8,8 @@ I’m also an NCC Naval Cadet with 3(K) Naval Unit, Kollam. Away from the keyboa
 
 | Project | What it does | Links |
 | --- | --- | --- |
-| **NearStock** | Helps customers check local stock and gives merchants tools to manage inventory, billing, and customer interactions. | [Live site](https://nearstockapp.vercel.app) · [Source code](https://github.com/alvinthomas206/NearStock) |
-| **Edathara Kudumbayogam** | A family association website for sharing its history, events, and announcements. Built with HTML, JavaScript, Tailwind CSS, Firebase, and Supabase. | [Live site](https://www.edatharakudumbayogam.com/) · [Source code](https://github.com/alvinthomas206/edathara) |
+| **NearStock** | Find and reserve products from nearby shops. Merchants can manage branch inventory, run point-of-sale checkout, and track purchases and sales. Merchant module controls and configurable pickup windows are in development. | [Live site](https://nearstockapp.vercel.app) · [Source code](https://github.com/alvinthomas206/NearStock) |
+| **Edathara Kudumbayogam** | A family hub with an interactive family tree, a member directory, private messages, and a gallery. The latest release improves mobile chat and adds Firebase notifications. Built with Next.js, React, TypeScript, and Firebase. | [Live site](https://www.edatharakudumbayogam.com/) · [Source code](https://github.com/alvinthomas206/EdatharaKudumbayogam-) |
 | **GoLocal** | A train and bus journey planner with a static HTML, CSS, and JavaScript frontend, Python endpoints, and a Firestore-backed bus admin portal. Fare comparison and multimodal routing are planned. **In development.** | [Preview](https://golocalbustrainnew.vercel.app/) · [Source code](https://github.com/alvinthomas206/golocalbustrain) |
 | **DocuPilot AI** | A hackathon MVP that turns a description or source-code ZIP into editable documentation, Mermaid diagrams, and Markdown. Built with Next.js, TypeScript, Gemini, and Zod. | [Source code](https://github.com/alvinthomas206/DocuPilot-AI) |
 
