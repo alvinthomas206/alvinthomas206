@@ -39,7 +39,7 @@ Open [localhost:3000](http://localhost:3000). Run `npm run build` to check the p
 ### Update the portfolio
 
 - Edit [`lib/portfolio.ts`](lib/portfolio.ts) to change projects, links, achievements, and gallery entries. Edit [`app/page.tsx`](app/page.tsx) for page copy and [`app/layout.tsx`](app/layout.tsx) for metadata.
-- Place portraits, project screenshots, and gallery photos in [`public/media`](public/media). Update their paths and alt text wherever they’re referenced. Gallery entries can link back to the original Instagram posts.
+- Place portraits, project screenshots, and gallery photos in [`public/media`](public/media). Update their paths and alt text wherever they’re referenced. The project cards use captures from the live NearStock, Edathara, and GoLocal sites and the local DocuPilot AI app. Gallery entries can link back to the original Instagram posts.
 - To enable the résumé download, add a PDF under `public/media` and set `profile.resume` to its public URL path.
 
 ### Contact form and Vercel

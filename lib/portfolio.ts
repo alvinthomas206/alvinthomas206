@@ -46,7 +46,7 @@ export const projects: Project[] = [
     tech: ["Next.js", "TypeScript", "Firebase", "Firestore", "Google Maps"],
     live: "https://nearstockapp.vercel.app",
     code: "https://github.com/alvinthomas206/NearStock",
-    image: { src: "/media/nearstock.jpg", alt: "NearStock merchant dashboard preview showing inventory and pickup bookings" },
+    image: { src: "/media/nearstock.jpg", alt: "NearStock homepage with nearby product search and merchant registration" },
   },
   {
     title: "Edathara Kudumbayogam",
@@ -55,7 +55,7 @@ export const projects: Project[] = [
     tech: ["Next.js", "React", "TypeScript", "Firebase"],
     live: "https://www.edatharakudumbayogam.com/",
     code: "https://github.com/alvinthomas206/EdatharaKudumbayogam-",
-    image: { src: "/media/edathara.jpg", alt: "Edathara Kudumbayogam homepage with a Kerala backwaters backdrop" },
+    image: { src: "/media/edathara.jpg", alt: "Edathara Kudumbayogam homepage in dark mode with family and event links" },
   },
   {
     title: "GoLocal",
@@ -67,7 +67,7 @@ export const projects: Project[] = [
     categories: ["Travel Tech", "Transportation", "Route Planning", "Full-Stack Development"],
     live: "https://golocalbustrainnew.vercel.app/",
     code: "https://github.com/alvinthomas206/golocalbustrain",
-    image: { src: "/media/golocal.jpg", alt: "GoLocal home screen with options for train and Kerala bus journeys" },
+    image: { src: "/media/golocal.jpg", alt: "GoLocal train planner with station, travel date, and class controls" },
     roadmap: {
       features: [
         "Plan journeys across trains, buses and other public transport modes.",
